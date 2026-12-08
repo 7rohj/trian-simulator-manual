@@ -66,7 +66,7 @@ nav:
       - "2.1 인원 및 그룹 설정": people/groups.md
       - "2.2 군중 배치": people/placement.md
       - "2.3 배치 영역 설정": people/random-zones.md
-      - "2.4 장애물 및 출입구 설정": people/obstacles-exits.md
+      # - "2.4 장애물 및 출입구 설정": people/obstacles-exits.md
 
   - 3. 시뮬레이션:
       - "3.1 대피 시나리오": simulation/scenarios.md
