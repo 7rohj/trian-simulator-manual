@@ -1,0 +1,81 @@
+site_name: 군중이동 시뮬레이터 사용자 매뉴얼
+
+copyright: >
+  © 2026 padostudio. All rights reserved.
+
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - content.code.annotate
+    - search.highlight
+    - search.suggest
+    - toc.integrate 
+
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: 다크 모드
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: 라이트 모드
+
+  font:
+    text: Pretendard
+    code: JetBrains Mono
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+site_name: 군중이동 시뮬레이터 사용자 매뉴얼
+
+nav:
+  - 서문: index.md
+  - 표기 규칙: conventions.md
+  - 기능: features.md
+  - 화면 구성 및 기본 조작: interface.md
+
+  - 1. 설치 및 실행:
+      - "1.1 시뮬레이터 설치": getting-started/installation.md
+      - "1.2 시뮬레이터 시작 및 종료": getting-started/start-and-exit.md
+      - "1.3 샘플 프로젝트 및 3D 공간 확인": getting-started/sample-session.md
+
+  - 2. 군중 및 공간 설정:
+      - "2.1 인원 및 그룹 설정": people/groups.md
+      - "2.2 군중 배치": people/placement.md
+      - "2.3 배치 영역 설정": people/random-zones.md
+      - "2.4 장애물 및 출입구 설정": people/obstacles-exits.md
+
+  - 3. 시뮬레이션:
+      - "3.1 대피 시나리오": simulation/scenarios.md
+      - "3.2 실행·일시정지·정지": simulation/controls.md
+      - "3.3 배속 및 군중 이동": simulation/speed.md
+
+  - 4. 화면 및 결과 분석:
+      - "4.1 카메라 시점 및 CCTV": analysis/cameras.md
+      - "4.2 화면 확대·축소": analysis/zoom.md
+      - "4.3 히트맵": analysis/heatmap.md
+      - "4.4 진행 상황 및 로그": analysis/results.md
+

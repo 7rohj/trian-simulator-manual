@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MkDocs generated site
+/site/
+
+# Local editor files
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
